@@ -372,7 +372,7 @@ async function checkBalance() {
   statusLine.innerHTML = '<span class="dot"></span>กำลังตรวจสอบ...';
 
   try {
-    const res = await fetch('https://api.gemai.cc/api/user/self', {
+    const res = await fetch('https://damp-recipe-bb29gemai-proxy.chonnicha7075.workers.dev/api/user/self', {
       headers: { 'Authorization': 'Bearer ' + key }
     });
     const data = await res.json();
